@@ -626,6 +626,7 @@ Nail polish contains toxic ingreients that are not only harmful to you but also 
 | [Nails Inc](https://www.nailsinc.com/en/plant-power/cpl-32.aspx) | Vegan, cruelty-free, recyclable bamboo cap |
 | [Sienna](https://sienna.co) | Vegan, certified B corp, cruelty-free, recyclable timber cap, Australian, head office and warehouse uses 100% renewable energy, packaging is 100% recyclable, printed on 100% local recycled stock, and have in-house recycling program where customers can return their empty bottles |
 | [B Kind](https://bkind.com) | Non-toxic, vegan, cruelty-free, Canadian |
+| [Anew nails ](https://www.anewnails.com) | | 
 
 ## Packaging/Shipping	
 | Brand/Shop	| Why? |	
